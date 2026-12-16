@@ -1,8 +1,5 @@
 # World Happiness Report — Exploratory Data Analysis
 
-> **Internship project** — completed as part of the **Virtual Internship at [Thiranex](https://www.thiranex.in/)**.  
-> **Task 3 of 4 — Exploratory Data Analysis (EDA):** Analyze a dataset to uncover patterns and trends using statistical summaries and visualizations, identify correlations and key influencing factors, and present insights in a structured report.
-
 ## Project Overview
 
 This project performs a systematic Exploratory Data Analysis on the World Happiness Report 2019 dataset — a global ranking of national happiness (self-reported life evaluation) alongside six factors commonly associated with wellbeing: GDP per capita, social support, healthy life expectancy, freedom to make life choices, generosity, and perceptions of corruption.
